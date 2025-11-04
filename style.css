@@ -1,0 +1,344 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 95%;
+  margin: 0 auto;
+}
+
+.clear-fix {
+  clear: both;
+}
+
+.header {
+  background-image: url("./img/IMG-20250929-WA0832.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+}
+
+.logo a {
+  float: left;
+  text-decoration: none;
+  color: white;
+  text-transform: uppercase;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 100;
+  letter-spacing: 1px;
+}
+
+ul li {
+  display: inline;
+}
+
+.main-nav ul {
+  margin-top: 10px;
+}
+
+ul a {
+  text-decoration: none;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  text-transform: uppercase;
+  padding-right: 15px;
+  margin-top: 10px;
+  transition: all 1s;
+  margin-right: 15px;
+  font-size: 16px;
+  font-weight: 100;
+  letter-spacing: 1px;
+}
+
+.nav {
+  background-color: black;
+  padding: 20px;
+}
+
+.main-nav {
+  float: right;
+}
+
+.main-nav ul a:hover {
+  color: yellowgreen;
+}
+
+.hero {
+  text-align: center;
+  width: 80%;
+  margin: 50px auto 0 auto;
+}
+
+.hero1 {
+  color: white;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 60px;
+  letter-spacing: 2px;
+}
+
+hr {
+  width: 50%;
+  border: solid 1px #61c2f7;
+  margin: 20px auto;
+}
+
+.hero p {
+  font-size: 18px;
+  margin: 25px 25%;
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+.hero a {
+  text-decoration: none;
+  color: #fff;
+  padding: 10px 20px;
+  border: solid 1px #61c2f7;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.design {
+  background-color: #eee;
+  text-align: center;
+  padding: 40px 0;
+}
+
+.design h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  font-weight: normal;
+  letter-spacing: 2px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.design p {
+  color: grey;
+  line-height: 1.5;
+  font-size: 18px;
+  text-align: justify;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  margin-top: 30px;
+}
+
+.gallery {
+  padding: 50px 0px;
+}
+
+.info {
+  text-align: center;
+}
+
+.info h2 {
+  font-size: 36px;
+  letter-spacing: 1px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: black;
+}
+
+.info p {
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #828282;
+  margin-bottom: 25px;
+}
+
+.logo {
+  float: left;
+}
+
+.icons {
+  padding: 50px 0px;
+}
+
+.row {
+  width: 90%;
+  margin: auto;
+}
+
+.icon {
+  float: left;
+  width: 30%;
+  margin-right: 30px;
+  text-align: center;
+}
+
+.icon i {
+  background-color: #61c2f7;
+  padding: 22px;
+  font-size: 35px;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.icon h3 {
+  color: #000;
+  letter-spacing: 1px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.icon p {
+  color: #828282;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+.x-row {
+  width: 100%;
+}
+
+.x-row .item {
+  width: 31%;
+  margin: 1%;
+  float: left;
+}
+
+.x-row .item img {
+  width: 100%;
+}
+
+.x-row .item {
+  width: 31%;
+  margin: 1%;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(28, 154, 238, 0.4);
+  text-align: center;
+  display: none;
+}
+
+.overlay i {
+  color: white;
+  font-size: 50px;
+  margin-top: 150px;
+  margin-left: 20px;
+}
+
+.item:hover .overlay {
+  display: block;
+}
+
+.contant {
+  background-image: url("./img/contactbg.png");
+  margin-top: 600px;
+  background-size: cover;
+  width: 100%;
+  height: 600px;
+  padding: 50px 0;
+  position: relative;
+
+}
+
+.rgba {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  background-size: cover;
+}
+
+.info-contant {
+  text-align: center;
+  margin-top: 100px;
+}
+
+.info-contant h2 {
+  font-size: 35px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: white;
+}
+
+.info-contant p {
+  color: #828281;
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 40px;
+}
+
+.form-contant {
+  width: 600px;
+  text-align: center;
+  margin: 20px auto;
+}
+
+#txtarea,#text,#email {
+  width: 600px;
+  padding: 15px;
+  margin-bottom: 15px;
+  background: transparent;
+  display: block;
+}
+
+span {
+  background: transparent;
+  padding: 10px 30px;
+  color: white;
+  font-size: 16px;
+  margin-left: 40px;
+  color: white;
+
+}
+
+input[type=checkbox] {
+  background: transparent;
+  padding: 10px 30px;
+  color:white ;
+  font-size: 16px;
+  border: solid 1px #61c2f7;
+}
+
+.footer {
+  padding: 25px;
+  background-color:white;
+  text-align: right;
+}
+
+.footer p {
+  color:white ;
+  text-align: left;
+  margin: 15px 60px;
+  font-size: 20px;
+}
+.footer a {
+  text-decoration: none;
+  font-size: 36px;
+  margin: 5px;
+  color: #61c2f7;
+}
+.clear {
+  clear: both;
+}
